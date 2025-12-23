@@ -4,7 +4,12 @@ def add_numbers(a, b):
 
 
 if __name__ == "__main__":
-    # Test cases
-    print(add_numbers(5, 3))        # 8
-    print(add_numbers(-1, 1))       # 0
-    print(add_numbers(3.5, 2.5))    # 6.0
+    # Example usage
+    result = add_numbers(5, 3)
+    print(f"5 + 3 = {result}")
+    
+    result = add_numbers(10.5, 2.3)
+    print(f"10.5 + 2.3 = {result}")
+    
+    result = add_numbers(-7, 12)
+    print(f"-7 + 12 = {result}")
