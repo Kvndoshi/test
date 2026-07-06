@@ -1,0 +1,9 @@
+[project]
+name = "blackjack-counting"
+version = "0.1.0"
+description = "Hi-Lo blackjack card counting demo"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.unittest]
+# Run with: python -m unittest discover -s tests -v
